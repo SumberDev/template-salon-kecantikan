@@ -1,0 +1,229 @@
+/*
+ * Token desain Teduh. Matcha (primer, hue 130) dan hojicha (aksen, hue 55) di atas krem hangat.
+ * QA membaca --color-primary* dan --color-accent*: hue 190 sampai 300 ditolak.
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/lora';
+@import '@fontsource-variable/epilogue';
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Epilogue Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Lora Variable', ui-serif, Georgia, serif;
+
+	--color-primary-50: oklch(0.975 0.02 130);
+	--color-primary-100: oklch(0.95 0.04 130);
+	--color-primary-200: oklch(0.9 0.07 130);
+	--color-primary-300: oklch(0.83 0.09 130);
+	--color-primary-400: oklch(0.74 0.105 130);
+	--color-primary-500: oklch(0.62 0.1 130);
+	--color-primary-600: oklch(0.54 0.095 130);
+	--color-primary-700: oklch(0.46 0.085 130);
+	--color-primary-800: oklch(0.38 0.07 130);
+	--color-primary-900: oklch(0.31 0.055 130);
+	--color-primary-950: oklch(0.22 0.04 130);
+
+	--color-accent-50: oklch(0.975 0.02 55);
+	--color-accent-100: oklch(0.95 0.035 55);
+	--color-accent-200: oklch(0.9 0.055 55);
+	--color-accent-300: oklch(0.84 0.07 55);
+	--color-accent-400: oklch(0.77 0.08 55);
+	--color-accent-500: oklch(0.7 0.08 55);
+	--color-accent-600: oklch(0.6 0.085 55);
+	--color-accent-700: oklch(0.5 0.08 55);
+	--color-accent-800: oklch(0.42 0.07 55);
+	--color-accent-900: oklch(0.35 0.055 55);
+	--color-accent-950: oklch(0.25 0.04 55);
+
+	--radius-card: 14px;
+}
+
+:root {
+	--page: oklch(0.97 0.012 110);
+	--surface: oklch(0.99 0.008 110);
+	--surface-2: oklch(0.94 0.016 110);
+	--line: oklch(0.87 0.02 110);
+	--fg: oklch(0.24 0.02 125);
+	--muted: oklch(0.47 0.02 120);
+	--primary: var(--color-primary-700);
+	--primary-fg: oklch(0.985 0.01 110);
+	--primary-soft: var(--color-primary-100);
+	--primary-soft-fg: var(--color-primary-800);
+	--accent: var(--color-accent-500);
+	--accent-fg: oklch(0.25 0.04 55);
+	--accent-ink: var(--color-accent-800);
+	--ring: var(--color-primary-500);
+	--ok: oklch(0.42 0.1 150);
+	--ok-soft: oklch(0.94 0.045 150);
+	--warn: oklch(0.45 0.09 65);
+	--warn-soft: oklch(0.95 0.06 85);
+	--bad: oklch(0.47 0.15 25);
+	--bad-soft: oklch(0.94 0.035 25);
+	--info: oklch(0.42 0.07 185);
+	--info-soft: oklch(0.94 0.025 185);
+	--paper: oklch(0.955 0.02 105);
+}
+
+.dark {
+	--page: oklch(0.19 0.012 125);
+	--surface: oklch(0.23 0.014 125);
+	--surface-2: oklch(0.275 0.016 125);
+	--line: oklch(0.34 0.02 125);
+	--fg: oklch(0.95 0.012 110);
+	--muted: oklch(0.73 0.02 115);
+	--primary: var(--color-primary-400);
+	--primary-fg: oklch(0.2 0.03 130);
+	--primary-soft: oklch(0.3 0.045 130);
+	--primary-soft-fg: var(--color-primary-200);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.22 0.04 55);
+	--accent-ink: var(--color-accent-300);
+	--ring: var(--color-primary-400);
+	--ok: oklch(0.82 0.1 150);
+	--ok-soft: oklch(0.31 0.05 150);
+	--warn: oklch(0.85 0.1 85);
+	--warn-soft: oklch(0.32 0.05 80);
+	--bad: oklch(0.82 0.11 25);
+	--bad-soft: oklch(0.31 0.06 25);
+	--info: oklch(0.82 0.08 185);
+	--info-soft: oklch(0.3 0.04 185);
+	--paper: oklch(0.215 0.016 120);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-accent-ink: var(--accent-ink);
+	--color-ring: var(--ring);
+	--color-ok: var(--ok);
+	--color-ok-soft: var(--ok-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+	--color-bad: var(--bad);
+	--color-bad-soft: var(--bad-soft);
+	--color-info: var(--info);
+	--color-info-soft: var(--info-soft);
+	--color-paper: var(--paper);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-optical-sizing: auto;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-200);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+	html:has(dialog[open]) {
+		overflow: hidden;
+	}
+}
+
+@layer components {
+	/* Folio: label kapital kecil ala nomor halaman majalah. */
+	.folio {
+		font-size: 0.6875rem;
+		line-height: 1rem;
+		font-weight: 600;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+		color: var(--muted);
+	}
+	/* Garis rambut ganda di bawah judul. */
+	.double-rule {
+		border-bottom: 1px solid var(--line);
+		position: relative;
+		padding-bottom: 0.9rem;
+	}
+	.double-rule::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		right: 0;
+		bottom: -4px;
+		border-bottom: 1px solid var(--line);
+	}
+	/* Sudut daun: penanda khas Teduh. */
+	.leaf {
+		border-radius: 1.1rem 0.25rem 1.1rem 0.25rem;
+	}
+	.dropcap::first-letter {
+		font-family: var(--font-display);
+		float: left;
+		font-size: 3.6em;
+		line-height: 0.82;
+		padding: 0.08em 0.1em 0 0;
+		color: var(--primary);
+		font-weight: 600;
+	}
+	.leader {
+		flex: 1;
+		min-width: 1rem;
+		border-bottom: 1.5px dotted var(--line);
+		transform: translateY(-0.28em);
+	}
+	.hatch {
+		background-image: repeating-linear-gradient(135deg, transparent 0 5px, color-mix(in oklch, var(--fg) 12%, transparent) 5px 6px);
+	}
+}
+
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+@keyframes sd-fade-up {
+	from {
+		transform: translateY(12px);
+	}
+	to {
+		transform: none;
+	}
+}
+.fade-up {
+	animation: sd-fade-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

@@ -1,0 +1,670 @@
+{
+	"brand": {
+		"name": "Teduh",
+		"tagline": "Therapist and room schedules that stop clashing."
+	},
+	"meta": {
+		"description": "Teduh: a booking and checkout app for beauty salons. Bookings per therapist and room, services and packages, product stock with expiry dates, and prepaid members."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Indonesian"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"dashboard": "Inbox",
+		"reservasi": "Bookings",
+		"layanan": "Services and packages",
+		"terapis": "Therapists",
+		"produk": "Product stock",
+		"member": "Members"
+	},
+	"navbar": {
+		"profile": "My profile",
+		"logout": "Sign out"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this entry?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"created": "New entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted.",
+		"demoHint": "Data is only kept on this page (demo)."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number, e.g. 0812-3456-7890.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"integer": "Enter a whole number, 0 or more.",
+		"agree": "You need to accept the terms."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"businessName": "Salon name",
+		"phone": "Phone number",
+		"phonePlaceholder": "0812-0000-0000"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "No matching entries.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"active": "Active",
+		"inactive": "Inactive"
+	},
+	"weekday": {
+		"0": "Mon",
+		"1": "Tue",
+		"2": "Wed",
+		"3": "Thu",
+		"4": "Fri",
+		"5": "Sat",
+		"6": "Sun"
+	},
+	"unit": {
+		"min": "min"
+	},
+	"skill": {
+		"rambut": "Hair",
+		"wajah": "Facial",
+		"kuku": "Nails",
+		"tubuh": "Body",
+		"rias": "Makeup"
+	},
+	"chart": {
+		"roomsOf": "of {n} rooms",
+		"daysLeft": "{n} days",
+		"daysUnit": "days from today"
+	},
+	"member": {
+		"sessionsAria": "{left} of {total} sessions left"
+	},
+	"error": {
+		"title": "Something went wrong",
+		"notFound": "Page not found",
+		"description": "The page you are looking for is not in this issue or has been moved.",
+		"home": "Back to the cover"
+	},
+	"auth": {
+		"demoNote": "Demo page: nothing is sent to a server, the sign-in button opens the dashboard directly.",
+		"login": {
+			"title": "Sign in to Teduh",
+			"subtitle": "Open your salon’s schedule board and inbox.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "No account yet?",
+			"register": "Register",
+			"success": "Signed in. Welcome back!"
+		},
+		"register": {
+			"title": "Register your salon",
+			"subtitle": "Fill in a few details, then try the dashboard right away.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I accept the terms of service and privacy policy.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in",
+			"success": "Sample account created."
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "Enter your account email. We will send a link to reset your password.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "If {email} is registered, a reset link has been sent. This is only a demo, no email is actually sent."
+		},
+		"greet": {
+			"login": "Welcome back.",
+			"register": "Let us begin here.",
+			"forgot": "Easy, we will sort it out."
+		}
+	},
+	"inbox": {
+		"folio": "No. 01, today",
+		"title": "Operations inbox",
+		"subtitle": "Bookings, reschedule requests, complaints, and reminders waiting for your decision.",
+		"toBoard": "Open the schedule board",
+		"summary": "{unread} unread, {open} still waiting for a decision",
+		"listLabel": "Incoming messages",
+		"detailLabel": "Message and actions",
+		"filterLabel": "Filter message type",
+		"filter": {
+			"all": "All",
+			"booking": "Schedule",
+			"complaint": "Complaints",
+			"reminder": "Reminders"
+		},
+		"type": {
+			"booking": "New booking",
+			"change": "Reschedule",
+			"complaint": "Complaint",
+			"reminder": "Reminder"
+		},
+		"sender": {
+			"stok": "Product stock",
+			"member": "Members",
+			"h1": "Automatic reminders"
+		},
+		"unread": "Unread",
+		"today": "Today",
+		"yesterday": "Yesterday",
+		"empty": "No messages in this category.",
+		"back": "Back to the list",
+		"handled": "Handled",
+		"handledNote": "Handled. This message needs no further action.",
+		"fact": {
+			"service": "Service",
+			"when": "Time",
+			"therapist": "Therapist",
+			"room": "Room"
+		},
+		"lastVisit": "Visit in question",
+		"chart": {
+			"rooms": "Rooms in use per hour, {date}",
+			"roomsAria": "Bar chart of rooms in use each hour, the requested hour is marked",
+			"expiry": "Shelf life, counted from today",
+			"expiryAria": "Shelf life ruler: expired, soon, and fine",
+			"sessions": "Sessions of {package}",
+			"sessionsText": "{used} of {total} sessions used"
+		},
+		"action": {
+			"confirm": "Confirm booking",
+			"offerOther": "Offer another time",
+			"decline": "Decline",
+			"approve": "Approve new time",
+			"reply": "Reply to guest",
+			"voucher": "Give a redo voucher",
+			"done": "Mark as done",
+			"useFirst": "Use first in treatments",
+			"offerPack": "Offer a renewal",
+			"sendAll": "Send all reminders"
+		},
+		"toast": {
+			"confirm": "Booking confirmed and reminder scheduled.",
+			"offerOther": "Message offering another time prepared (demo).",
+			"decline": "Request declined and the guest informed.",
+			"approve": "Booking moved and its reminder moved with it.",
+			"reply": "Reply sent (demo).",
+			"voucher": "Redo voucher noted for the next visit.",
+			"done": "Message marked as done.",
+			"useFirst": "Product flagged to be used first.",
+			"offerPack": "Renewal offer noted (demo).",
+			"sendAll": "Reminders sent to all guests tomorrow (demo)."
+		},
+		"m1": {
+			"subject": "New booking: {service}, {date} at {time}",
+			"body": "{name} asks for {service} on {date} at {time} with {therapist} in {room}. Check the room chart before you confirm."
+		},
+		"m2": {
+			"subject": "Complaint: highlight colour came out too light",
+			"body": "{name} wrote after {service} on {date}: the colour is lighter than the sample she chose. She asks for it to be fixed and has not asked for a refund."
+		},
+		"m3": {
+			"subject": "{product} has {days} days left",
+			"body": "{stock} {unit} still on record and about to expire. Use it first in the treatment rooms, do not put it on the shelf."
+		},
+		"m4": {
+			"subject": "Reschedule: {service} moves to {date}, {time}",
+			"body": "{name} asks to move {service} from {oldDate} at {oldTime} to {date} at {time}. {therapist} is free at the new time."
+		},
+		"m5": {
+			"subject": "New booking: {service}, {date} at {time}",
+			"body": "{name} wants {service} on {date} at {time}. {therapist} is free, but check the room chart before confirming."
+		},
+		"m6": {
+			"subject": "{count} bookings tomorrow have not been reminded",
+			"body": "The day-before reminder has not gone to guests with an appointment tomorrow. Send it now so cancellations can be filled today."
+		},
+		"m7": {
+			"subject": "{name} has {left} sessions left",
+			"body": "{name}’s {package} pack has {left} of {total} sessions left. Offer a renewal at the next visit."
+		},
+		"m8": {
+			"subject": "Complaint: waited too long for {service}",
+			"body": "{name} waited about 40 minutes before {service} started. She was not angry, but asked that the schedule not be packed so tightly."
+		},
+		"m9": {
+			"subject": "Bridal package booking: {service}",
+			"body": "{name} asks for {date} at {time} for {service}, done by {therapist} in {room}. This package takes the whole day, make sure nothing else is booked in the makeup room."
+		},
+		"m10": {
+			"subject": "{product} expired {days} days ago",
+			"body": "{stock} {unit} is still on the shelf. Take it out of stock so it is neither used nor sold."
+		},
+		"m11": {
+			"subject": "Reschedule: {service} moved earlier to {time}",
+			"body": "{name} asks to move {service} on {oldDate} earlier, from {oldTime} to {time}. {therapist} is free then."
+		},
+		"m12": {
+			"subject": "{name}’s pack has ended",
+			"body": "The validity of {name}’s {package} pack has passed with {left} sessions unused. Ask whether she wants to renew."
+		}
+	},
+	"landing": {
+		"nav": {
+			"menu": "Main menu",
+			"rubrik": "Sections",
+			"tarif": "Rates",
+			"faq": "Ask the editors",
+			"login": "Sign in",
+			"demo": "Try the demo"
+		},
+		"cover": {
+			"masthead1": "Salon management app",
+			"masthead2": "Bookings, checkout, stock, members",
+			"masthead3": "Issue 12, December 2026",
+			"title": "Booking and checkout app for beauty salons",
+			"lede": "Teduh keeps bookings per therapist and room, runs checkout including member sessions left, and watches product stock before it expires. This is a static demo with sample data.",
+			"issueLabel": "Cover story",
+			"issue": "The Thursday afternoon that no longer clashes",
+			"lines": [
+				{
+					"page": "Page 02",
+					"text": "Two facials, one room, zero fuss"
+				},
+				{
+					"page": "Page 04",
+					"text": "Bridal package paid in three parts, still one receipt"
+				},
+				{
+					"page": "Page 06",
+					"text": "Serum that expires Friday, caught on Wednesday"
+				}
+			],
+			"cta": "Open the demo dashboard",
+			"ctaTarif": "Read the rate card",
+			"sceneLabel": "3D illustration of a serum bottle and a round mirror"
+		},
+		"rubrik": {
+			"label": "Section"
+		},
+		"r1": {
+			"kicker": "Bookings",
+			"title": "One facial room, two guests, the same hour",
+			"p1": "At Salon Kenanga Asri in Malang, the booking book used to be handwritten at the front desk. Every Saturday afternoon something clashed: two facial guests for Melati Room at three, or Laras booked for a creambath while still standing at the smoothing chair.",
+			"p2": "Teduh puts the schedule on one board: a row per therapist, columns for hours, colours for status. When a new booking is entered, an hour that collides with another therapist or room is refused on the spot. The day-before reminder is logged on the same row, so reception knows who was already told.",
+			"quote": "I used to memorise who runs late. Now the schedule does the remembering.",
+			"quoteBy": "Maharani Kusuma, owner of Salon Kenanga Asri, Malang (fictional)",
+			"boardTitle": "Schedule board, Saturday 2 pm to 5 pm",
+			"rows": [
+				{
+					"who": "Laras",
+					"role": "Hair"
+				},
+				{
+					"who": "Nadia",
+					"role": "Facial"
+				},
+				{
+					"who": "Tiara",
+					"role": "Nails"
+				}
+			],
+			"b1": "Smoothing",
+			"b2": "Hydra facial",
+			"b3": "Gel polish",
+			"b4": "Creambath",
+			"b5": "Acne facial",
+			"note": "Refused: Melati Room is taken at 3 pm",
+			"legend1": "Confirmed",
+			"legend2": "Awaiting confirmation"
+		},
+		"r2": {
+			"kicker": "Checkout and packages",
+			"title": "A bridal package paid in three parts, still one receipt",
+			"p1": "A bridal package is not paid in one sitting. There is a deposit when the date is chosen, a second part a month ahead, and the balance a week before. Teduh keeps all of it on one receipt, with the remaining amount always written at the bottom.",
+			"p2": "For members, checkout reads the prepaid card first. A 10-session facial pack with three left drops to two as soon as the treatment is marked done, with the therapist who did it, so commission comes from the same record.",
+			"p3": "A guest who only wants a haircut can still pay in ten seconds: pick the service, pick cash or QRIS, done. No screen forces you to fill in guest details first.",
+			"receipt": "Receipt 0412",
+			"receiptFor": "In the name of Salsabila Hakim",
+			"l1": "Melati Bridal Package",
+			"l2": "Bridesmaid makeup, 2 people",
+			"l3": "Total",
+			"l4": "Deposit, 12 Nov",
+			"l5": "Part 2, 25 Nov",
+			"l6": "Balance due",
+			"member": "Member card: 10-session facial pack",
+			"memberLeft": "3 sessions left"
+		},
+		"r3": {
+			"kicker": "Stock and expiry",
+			"title": "Serum that expires Friday, caught on Wednesday",
+			"p1": "Salon products have two fates. Those used in the treatment room run down bit by bit, those on the shelf run down at checkout. Teduh keeps the two apart and gives every bottle an expiry date, so a clay mask with a week left does not end up on a bride’s face.",
+			"p2": "The safe limit is yours to set. The default is 60 days: past that, the bottle gets a yellow tag in the list and shows up in the inbox as a reminder.",
+			"aside": "Margin note: treatment stock drops with each service, retail stock drops at checkout.",
+			"shelfLabel": "Product shelf with expiry tags",
+			"tag1": "Fine",
+			"tag2": "Soon",
+			"tag3": "Expired",
+			"item1": "Serum C",
+			"item2": "Toner",
+			"item3": "Mask",
+			"item4": "Night cream",
+			"item5": "Hair oil",
+			"d1": "218 days",
+			"d2": "41 days",
+			"d3": "3 days",
+			"d4": "9 days ago",
+			"d5": "330 days"
+		},
+		"short": {
+			"title": "Short columns",
+			"items": [
+				{
+					"name": "Services and packages",
+					"text": "Cut, creambath, facial, manicure, up to the siraman package, written once with duration and price. Change a price once and the schedule and checkout follow."
+				},
+				{
+					"name": "Therapists",
+					"text": "Morning or afternoon shift, days off, skills, and each therapist’s commission rate. Anyone on leave stays out of the booking choices."
+				},
+				{
+					"name": "Members",
+					"text": "Prepaid packs with sessions left, validity dates, and treatment history. A guest asks how many sessions remain, the answer is one tap away."
+				}
+			]
+		},
+		"tarif": {
+			"kicker": "Back page",
+			"title": "Subscription rate card",
+			"intro": "Paid monthly, no per-transaction fee. Every module is in every plan; only the number of therapists, rooms, and branches differs.",
+			"cols": [
+				"Plan",
+				"Best for",
+				"Therapists",
+				"Rooms",
+				"Branches",
+				"Per month"
+			],
+			"rows": [
+				{
+					"name": "Single Chair",
+					"fit": "Home salon with one or two chairs",
+					"therapists": "3",
+					"rooms": "2",
+					"branches": "1",
+					"price": "Rp 149.000"
+				},
+				{
+					"name": "Mid Salon",
+					"fit": "Salon with facial rooms and a nail desk",
+					"therapists": "12",
+					"rooms": "8",
+					"branches": "1",
+					"price": "Rp 349.000"
+				},
+				{
+					"name": "Branch Chain",
+					"fit": "Several branches sharing members",
+					"therapists": "40",
+					"rooms": "30",
+					"branches": "3",
+					"price": "Rp 749.000"
+				}
+			],
+			"note": "Sample prices for the template demo. Template buyers are free to set the prices of their own product."
+		},
+		"faq": {
+			"kicker": "Editors’ column",
+			"title": "Questions and answers",
+			"items": [
+				{
+					"q": "Is the data in this demo real?",
+					"a": "No. Every guest name, therapist, and number is sample data made for the demo. Nothing is sent to a server."
+				},
+				{
+					"q": "Can reception use it from a phone?",
+					"a": "Yes. The schedule board and tables scroll sideways inside their own box, and the new booking form fits a phone screen."
+				},
+				{
+					"q": "What if a guest changes the time?",
+					"a": "Edit the booking. Teduh checks again that the therapist and room are free, and the reminder moves with it."
+				},
+				{
+					"q": "Can member sessions be used at another branch?",
+					"a": "Yes. Sessions belong to the member, not the branch, so the Branch Chain plan shares one balance."
+				},
+				{
+					"q": "How is therapist commission worked out?",
+					"a": "The commission rate is set per therapist. It is counted from treatments marked done, not from ones merely scheduled."
+				},
+				{
+					"q": "Is there an English version?",
+					"a": "Yes. The ID or EN button at the top switches all text, the dashboard included."
+				}
+			]
+		},
+		"colophon": {
+			"title": "Colophon",
+			"about": "Teduh is a management app for beauty salons: bookings, checkout, stock, and members. This page is the demo issue; every name and number in it is fictional.",
+			"address": "Editorial office",
+			"addressText": "18 Kawi Street, Malang 65119",
+			"phone": "Phone 0812-0000-1234",
+			"email": "halo@teduh.contoh.id",
+			"access": "Access",
+			"register": "Register",
+			"credit": "Template by SumberDev",
+			"printed": "Printed on screen, demo issue."
+		}
+	},
+	"res": {
+		"folio": "No. 02, schedule",
+		"title": "Bookings",
+		"subtitle": "Treatment schedule per therapist and room. Clashing times are refused on save.",
+		"add": "Add booking",
+		"edit": "Edit booking",
+		"formHint": "Therapist and room are checked for clashes.",
+		"boardTitle": "Schedule board",
+		"prevDay": "Previous day",
+		"nextDay": "Next day",
+		"today": "Today",
+		"listTitle": "Booking list",
+		"search": "Search name, number, therapist, service…",
+		"allStatus": "All statuses",
+		"filterStatus": "Filter by status",
+		"col": {
+			"id": "Number",
+			"when": "Time",
+			"customer": "Guest",
+			"service": "Service",
+			"therapist": "Therapist",
+			"room": "Room",
+			"status": "Status",
+			"reminder": "Day-before reminder"
+		},
+		"reminderSent": "Sent",
+		"reminderNone": "Not yet",
+		"reminderH1": "Send a day-before reminder to the guest",
+		"date": "Date",
+		"time": "Start time",
+		"errHours": "Outside opening hours (9 am to 8 pm).",
+		"errTherapist": "This therapist already has a booking at that time.",
+		"errRoom": "{room} is already in use at that time.",
+		"status": {
+			"scheduled": "Scheduled",
+			"confirmed": "Confirmed",
+			"ongoing": "In progress",
+			"done": "Done",
+			"cancelled": "Cancelled",
+			"noshow": "No show"
+		}
+	},
+	"svc": {
+		"folio": "No. 03, treatment menu",
+		"title": "Services and packages",
+		"subtitle": "Treatments with duration and price. Change it once and the schedule and checkout follow.",
+		"add": "Add service",
+		"edit": "Edit service",
+		"search": "Search services or package contents…",
+		"allCategories": "All",
+		"filterCategory": "Filter by category",
+		"cat": {
+			"rambut": "Hair",
+			"wajah": "Facial",
+			"kuku": "Nails",
+			"tubuh": "Body",
+			"pengantin": "Bridal packages"
+		},
+		"col": {
+			"name": "Service",
+			"category": "Category",
+			"duration": "Duration",
+			"price": "Price",
+			"status": "Status"
+		},
+		"priceHint": "In Rupiah, no separators.",
+		"contents": "Package contents",
+		"contentsHint": "List the included treatments, separated by commas.",
+		"activeLabel": "Show in booking and checkout choices"
+	},
+	"trp": {
+		"folio": "No. 04, the team",
+		"title": "Therapists",
+		"subtitle": "Skills, shifts, working days, and each therapist’s commission rate.",
+		"add": "Add therapist",
+		"edit": "Edit therapist",
+		"search": "Search name or phone number…",
+		"allBranches": "All branches",
+		"filterBranch": "Filter by branch",
+		"branch": "Branch",
+		"col": {
+			"name": "Therapist",
+			"skills": "Skills",
+			"shift": "Shift",
+			"days": "Working days",
+			"commission": "Commission",
+			"status": "Status"
+		},
+		"daysAria": "Working days in a week, Monday to Sunday",
+		"shift": {
+			"pagi": "Morning shift",
+			"siang": "Afternoon shift",
+			"penuh": "Full shift"
+		},
+		"status": {
+			"active": "On duty",
+			"leave": "On leave",
+			"sick": "Sick leave"
+		},
+		"errCommission": "Enter a commission rate between 0 and 60.",
+		"errSkills": "Choose at least one skill."
+	},
+	"prd": {
+		"folio": "No. 05, storeroom",
+		"title": "Product stock",
+		"subtitle": "Products used in treatment rooms and products sold on the shelf, with expiry dates.",
+		"add": "Add product",
+		"edit": "Edit product",
+		"search": "Search product name or code…",
+		"alertLine": "{n} products need attention as of {date}: low stock or expiring within 60 days.",
+		"allTypes": "All",
+		"filterType": "Filter by product type",
+		"filterWatch": "Filter by condition",
+		"watch": {
+			"all": "Any condition",
+			"soon": "Expiring soon",
+			"expired": "Expired",
+			"low": "Low stock"
+		},
+		"type": {
+			"pakai": "Treatment use",
+			"jual": "For sale"
+		},
+		"col": {
+			"name": "Product",
+			"type": "Type",
+			"stock": "Stock",
+			"expiry": "Expiry",
+			"price": "Price"
+		},
+		"category": "Category",
+		"minStock": "Minimum level",
+		"unit": "Unit",
+		"lowStock": "Below the minimum of {min}",
+		"expiredAgo": "{n} days over",
+		"soonIn": "in {n} days",
+		"okState": "Fine"
+	},
+	"mbr": {
+		"folio": "No. 06, regulars",
+		"title": "Members",
+		"subtitle": "Prepaid packs, sessions left, validity, and treatment history of each member.",
+		"add": "Add member",
+		"edit": "Edit member",
+		"search": "Search name, phone, or pack…",
+		"filterWatch": "Filter by pack condition",
+		"watch": {
+			"all": "All packs",
+			"low": "1 or 2 sessions left",
+			"expired": "Past validity",
+			"empty": "No sessions left"
+		},
+		"col": {
+			"name": "Member",
+			"level": "Level",
+			"package": "Pack",
+			"left": "Sessions left",
+			"valid": "Valid until"
+		},
+		"level": {
+			"melati": "Melati",
+			"kenanga": "Kenanga",
+			"anggrek": "Anggrek"
+		},
+		"leftOf": "{left} of {total} left",
+		"expired": "Validity passed",
+		"used": "Sessions used",
+		"errUsed": "Enter 0 to {max}.",
+		"history": "Treatment history",
+		"historyTitle": "{name}’s history",
+		"historyEmpty": "No treatments recorded yet."
+	},
+	"sidebar": {
+		"branch": "Branch",
+		"search": "Search menu",
+		"shortcut": "Ctrl K",
+		"searchHint": "Search menu",
+		"b1": "Kenanga Asri, Malang",
+		"b2": "Kenanga Dieng",
+		"b3": "Kenanga Batu",
+		"empty": "No menu matches.",
+		"logout": "Log out",
+		"today": "Today",
+		"shift": "Afternoon shift",
+		"quick": "New booking"
+	}
+}

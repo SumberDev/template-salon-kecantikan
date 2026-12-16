@@ -1,0 +1,670 @@
+{
+	"brand": {
+		"name": "Teduh",
+		"tagline": "Jadwal terapis dan ruangan, tidak bentrok lagi."
+	},
+	"meta": {
+		"description": "Teduh: aplikasi booking dan kasir untuk salon kecantikan. Reservasi per terapis dan ruangan, layanan dan paket, stok produk dengan kedaluwarsa, serta member prabayar."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"dashboard": "Kotak masuk",
+		"reservasi": "Reservasi",
+		"layanan": "Layanan dan paket",
+		"terapis": "Terapis",
+		"produk": "Stok produk",
+		"member": "Member"
+	},
+	"navbar": {
+		"profile": "Profil saya",
+		"logout": "Keluar"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "{item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus.",
+		"demoHint": "Data hanya tersimpan di halaman ini (demo)."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid, mis. 0812-3456-7890.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan bilangan bulat 0 atau lebih.",
+		"agree": "Anda perlu menyetujui syarat dan ketentuan."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"businessName": "Nama salon",
+		"phone": "Nomor telepon",
+		"phonePlaceholder": "0812-0000-0000"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"active": "Aktif",
+		"inactive": "Nonaktif"
+	},
+	"weekday": {
+		"0": "Sen",
+		"1": "Sel",
+		"2": "Rab",
+		"3": "Kam",
+		"4": "Jum",
+		"5": "Sab",
+		"6": "Min"
+	},
+	"unit": {
+		"min": "menit"
+	},
+	"skill": {
+		"rambut": "Rambut",
+		"wajah": "Wajah",
+		"kuku": "Kuku",
+		"tubuh": "Tubuh",
+		"rias": "Rias"
+	},
+	"chart": {
+		"roomsOf": "dari {n} ruangan",
+		"daysLeft": "{n} hari",
+		"daysUnit": "hari dari hari ini"
+	},
+	"member": {
+		"sessionsAria": "Sisa {left} dari {total} sesi"
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak ada di edisi ini atau sudah dipindahkan.",
+		"home": "Kembali ke sampul"
+	},
+	"auth": {
+		"demoNote": "Halaman demo: tidak ada data yang dikirim ke server, tombol masuk langsung membuka dasbor.",
+		"login": {
+			"title": "Masuk ke Teduh",
+			"subtitle": "Buka papan jadwal dan kotak masuk salon Anda.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Belum punya akun?",
+			"register": "Daftar",
+			"success": "Berhasil masuk. Selamat datang kembali!"
+		},
+		"register": {
+			"title": "Daftarkan salon Anda",
+			"subtitle": "Isi data singkat, lalu langsung coba dasbornya.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya menyetujui syarat layanan dan kebijakan privasi.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun contoh berhasil dibuat."
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Masukkan email akun Anda. Kami kirim tautan untuk mengatur ulang kata sandi.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Periksa email Anda",
+			"sentText": "Jika {email} terdaftar, tautan pengaturan ulang sudah dikirim. Ini hanya demo, tidak ada email yang benar-benar terkirim."
+		},
+		"greet": {
+			"login": "Selamat datang kembali.",
+			"register": "Mari mulai dari sini.",
+			"forgot": "Tenang, kita pulihkan."
+		}
+	},
+	"inbox": {
+		"folio": "No. 01, hari ini",
+		"title": "Kotak masuk operasional",
+		"subtitle": "Booking, permintaan ubah jadwal, keluhan, dan pengingat yang menunggu keputusan Anda.",
+		"toBoard": "Buka papan jadwal",
+		"summary": "{unread} belum dibaca, {open} masih menunggu keputusan",
+		"listLabel": "Daftar pesan masuk",
+		"detailLabel": "Isi pesan dan aksi",
+		"filterLabel": "Saring jenis pesan",
+		"filter": {
+			"all": "Semua",
+			"booking": "Jadwal",
+			"complaint": "Keluhan",
+			"reminder": "Pengingat"
+		},
+		"type": {
+			"booking": "Booking baru",
+			"change": "Ubah jadwal",
+			"complaint": "Keluhan",
+			"reminder": "Pengingat"
+		},
+		"sender": {
+			"stok": "Stok produk",
+			"member": "Member",
+			"h1": "Pengingat otomatis"
+		},
+		"unread": "Belum dibaca",
+		"today": "Hari ini",
+		"yesterday": "Kemarin",
+		"empty": "Tidak ada pesan di kategori ini.",
+		"back": "Kembali ke daftar",
+		"handled": "Ditangani",
+		"handledNote": "Sudah ditangani. Pesan ini tidak perlu tindakan lagi.",
+		"fact": {
+			"service": "Layanan",
+			"when": "Jadwal",
+			"therapist": "Terapis",
+			"room": "Ruangan"
+		},
+		"lastVisit": "Kunjungan yang dimaksud",
+		"chart": {
+			"rooms": "Ruangan terpakai per jam, {date}",
+			"roomsAria": "Grafik batang jumlah ruangan terpakai tiap jam, jam yang diminta ditandai",
+			"expiry": "Umur simpan, dihitung dari hari ini",
+			"expiryAria": "Penggaris umur simpan: lewat, segera, dan aman",
+			"sessions": "Sesi {package}",
+			"sessionsText": "{used} dari {total} sesi sudah terpakai"
+		},
+		"action": {
+			"confirm": "Konfirmasi booking",
+			"offerOther": "Tawarkan jam lain",
+			"decline": "Tolak",
+			"approve": "Setujui jadwal baru",
+			"reply": "Balas tamu",
+			"voucher": "Beri voucher perbaikan",
+			"done": "Tandai selesai",
+			"useFirst": "Pakai dulu di treatment",
+			"offerPack": "Tawarkan perpanjangan",
+			"sendAll": "Kirim semua pengingat"
+		},
+		"toast": {
+			"confirm": "Booking dikonfirmasi dan pengingat dijadwalkan.",
+			"offerOther": "Pesan tawaran jam lain disiapkan (demo).",
+			"decline": "Permintaan ditolak dan tamu diberi kabar.",
+			"approve": "Jadwal diubah dan pengingat ikut bergeser.",
+			"reply": "Balasan terkirim (demo).",
+			"voucher": "Voucher perbaikan dicatat untuk kunjungan berikutnya.",
+			"done": "Pesan ditandai selesai.",
+			"useFirst": "Produk diberi tanda pakai lebih dulu.",
+			"offerPack": "Penawaran perpanjangan dicatat (demo).",
+			"sendAll": "Pengingat dikirim ke semua tamu besok (demo)."
+		},
+		"m1": {
+			"subject": "Booking baru: {service}, {date} jam {time}",
+			"body": "{name} minta {service} pada {date} jam {time} dengan {therapist} di {room}. Periksa isi ruangan pada grafik sebelum Anda mengonfirmasi."
+		},
+		"m2": {
+			"subject": "Keluhan: warna highlight terlalu terang",
+			"body": "{name} mengirim pesan setelah {service} pada {date}: warnanya lebih terang dari contoh yang ia pilih. Ia minta diperbaiki dan belum meminta uang kembali."
+		},
+		"m3": {
+			"subject": "{product} tinggal {days} hari",
+			"body": "Stok {stock} {unit} masih tercatat dan segera kedaluwarsa. Pakai lebih dulu di ruang treatment, jangan dipajang di etalase."
+		},
+		"m4": {
+			"subject": "Ubah jadwal: {service} pindah ke {date}, {time}",
+			"body": "{name} minta {service} dipindah dari {oldDate} jam {oldTime} ke {date} jam {time}. {therapist} kosong di jam yang baru."
+		},
+		"m5": {
+			"subject": "Booking baru: {service}, {date} jam {time}",
+			"body": "{name} ingin {service} pada {date} jam {time}. {therapist} kosong, tetapi cek isi ruangan di grafik sebelum konfirmasi."
+		},
+		"m6": {
+			"subject": "{count} reservasi besok belum diingatkan",
+			"body": "Pengingat H-1 belum terkirim ke tamu yang punya janji besok. Kirim sekarang supaya yang batal bisa digantikan hari ini."
+		},
+		"m7": {
+			"subject": "{name} tinggal {left} sesi",
+			"body": "Paket {package} milik {name} tinggal {left} dari {total} sesi. Tawarkan perpanjangan saat kunjungan berikutnya."
+		},
+		"m8": {
+			"subject": "Keluhan: menunggu terlalu lama untuk {service}",
+			"body": "{name} menunggu sekitar 40 menit sebelum {service} dimulai. Ia tidak marah, tetapi mengingatkan agar jadwal tidak terlalu rapat."
+		},
+		"m9": {
+			"subject": "Booking paket pengantin: {service}",
+			"body": "{name} minta tanggal {date} jam {time} untuk {service}, dikerjakan {therapist} di {room}. Paket ini memakan seluruh hari, pastikan tidak ada booking lain di ruang rias."
+		},
+		"m10": {
+			"subject": "{product} sudah kedaluwarsa {days} hari",
+			"body": "Sisa {stock} {unit} masih ada di rak. Keluarkan dari stok supaya tidak terpakai atau terjual."
+		},
+		"m11": {
+			"subject": "Ubah jadwal: {service} dimajukan ke jam {time}",
+			"body": "{name} minta {service} pada {oldDate} dimajukan dari jam {oldTime} ke jam {time}. {therapist} kosong di jam itu."
+		},
+		"m12": {
+			"subject": "Paket {name} sudah berakhir",
+			"body": "Masa berlaku paket {package} milik {name} sudah lewat, sisa {left} sesi belum terpakai. Tanyakan apakah ia mau memperpanjang."
+		}
+	},
+	"landing": {
+		"nav": {
+			"menu": "Menu utama",
+			"rubrik": "Rubrik",
+			"tarif": "Tarif",
+			"faq": "Tanya redaksi",
+			"login": "Masuk",
+			"demo": "Coba demo"
+		},
+		"cover": {
+			"masthead1": "Aplikasi manajemen salon",
+			"masthead2": "Reservasi, kasir, stok, member",
+			"masthead3": "Edisi 12, Desember 2026",
+			"title": "Aplikasi booking dan kasir untuk salon kecantikan",
+			"lede": "Teduh mencatat reservasi per terapis dan ruangan, menghitung kasir beserta sisa sesi member, dan menjaga stok produk sebelum kedaluwarsa. Ini demo statis dengan data contoh.",
+			"issueLabel": "Judul edisi",
+			"issue": "Kamis sore yang tidak lagi bentrok",
+			"lines": [
+				{
+					"page": "Hlm. 02",
+					"text": "Dua tamu facial, satu ruangan, nol keributan"
+				},
+				{
+					"page": "Hlm. 04",
+					"text": "Paket pengantin dibayar tiga kali, notanya tetap satu"
+				},
+				{
+					"page": "Hlm. 06",
+					"text": "Serum kedaluwarsa Jumat, ketahuan hari Rabu"
+				}
+			],
+			"cta": "Buka dasbor demo",
+			"ctaTarif": "Baca daftar tarif",
+			"sceneLabel": "Ilustrasi 3D botol serum dan cermin bulat"
+		},
+		"rubrik": {
+			"label": "Rubrik"
+		},
+		"r1": {
+			"kicker": "Reservasi",
+			"title": "Satu ruang facial, dua tamu, jam yang sama",
+			"p1": "Di Salon Kenanga Asri, Malang, buku reservasi dulu ditulis tangan di meja depan. Tiap Sabtu sore ada saja yang bentrok: dua tamu facial untuk Ruang Melati jam tiga, atau Mbak Laras dijadwalkan creambath padahal masih berdiri di kursi smoothing.",
+			"p2": "Teduh menaruh jadwal di satu papan: satu baris untuk tiap terapis, kolom untuk jam, warna untuk status. Saat reservasi baru diisi, jam yang menabrak terapis atau ruangan lain langsung ditolak. Pengingat H-1 tercatat di baris yang sama, jadi resepsionis tahu siapa yang sudah dikabari.",
+			"quote": "Dulu saya hafal siapa yang suka telat. Sekarang jadwalnya yang hafal.",
+			"quoteBy": "Maharani Kusuma, pemilik Salon Kenanga Asri, Malang (tokoh fiktif)",
+			"boardTitle": "Papan jadwal, Sabtu 14.00 sampai 17.00",
+			"rows": [
+				{
+					"who": "Laras",
+					"role": "Rambut"
+				},
+				{
+					"who": "Nadia",
+					"role": "Wajah"
+				},
+				{
+					"who": "Tiara",
+					"role": "Kuku"
+				}
+			],
+			"b1": "Smoothing",
+			"b2": "Facial hydra",
+			"b3": "Gel polish",
+			"b4": "Creambath",
+			"b5": "Facial acne",
+			"note": "Ditolak: Ruang Melati sudah dipakai jam 15.00",
+			"legend1": "Dikonfirmasi",
+			"legend2": "Menunggu konfirmasi"
+		},
+		"r2": {
+			"kicker": "Kasir dan paket",
+			"title": "Paket pengantin dibayar tiga kali, notanya tetap satu",
+			"p1": "Paket pengantin tidak dibayar sekali duduk. Ada uang muka saat memilih tanggal, termin kedua sebulan sebelum hari H, pelunasan seminggu sebelumnya. Kasir Teduh menyimpan semuanya di satu nota, dengan sisa tagihan yang selalu ditulis paling bawah.",
+			"p2": "Untuk member, kasir membaca kartu prabayar lebih dulu. Facial 10 sesi yang tinggal tiga akan berkurang satu begitu treatment dicatat selesai, lengkap dengan terapis yang mengerjakannya, sehingga komisi dihitung dari catatan yang sama.",
+			"p3": "Tamu yang hanya potong rambut tetap bisa dibayar dalam sepuluh detik: pilih layanan, pilih tunai atau QRIS, selesai. Tidak ada layar yang memaksa mengisi data tamu lebih dulu.",
+			"receipt": "Nota 0412",
+			"receiptFor": "Atas nama Salsabila Hakim",
+			"l1": "Paket Pengantin Melati",
+			"l2": "Rias pengiring, 2 orang",
+			"l3": "Jumlah",
+			"l4": "Uang muka, 12 Nov",
+			"l5": "Termin 2, 25 Nov",
+			"l6": "Sisa tagihan",
+			"member": "Kartu member: Facial 10 sesi",
+			"memberLeft": "Sisa 3 sesi"
+		},
+		"r3": {
+			"kicker": "Stok dan kedaluwarsa",
+			"title": "Serum kedaluwarsa Jumat, ketahuan hari Rabu",
+			"p1": "Produk salon punya dua nasib. Yang dipakai di ruang treatment habis sedikit demi sedikit, yang dijual di etalase habis lewat kasir. Teduh memisahkan keduanya dan memberi tiap botol tanggal kedaluwarsa, supaya masker lumpur yang tinggal sepekan tidak terpakai ke wajah tamu pengantin.",
+			"p2": "Batas aman bisa Anda atur. Bawaannya 60 hari: lewat dari itu, botol diberi tanda kuning di daftar dan muncul di kotak masuk sebagai pengingat.",
+			"aside": "Catatan pinggir: stok pakai berkurang tiap treatment, stok jual berkurang di kasir.",
+			"shelfLabel": "Rak produk dengan penanda kedaluwarsa",
+			"tag1": "Aman",
+			"tag2": "Segera",
+			"tag3": "Lewat",
+			"item1": "Serum C",
+			"item2": "Toner",
+			"item3": "Masker",
+			"item4": "Krim malam",
+			"item5": "Minyak",
+			"d1": "218 hari",
+			"d2": "41 hari",
+			"d3": "3 hari",
+			"d4": "9 hari lalu",
+			"d5": "330 hari"
+		},
+		"short": {
+			"title": "Rubrik pendek",
+			"items": [
+				{
+					"name": "Layanan dan paket",
+					"text": "Potong, creambath, facial, manicure, sampai paket siraman ditulis sekali lengkap dengan durasi dan harga. Ubah harga sekali, jadwal dan kasir ikut."
+				},
+				{
+					"name": "Terapis",
+					"text": "Shift pagi atau siang, hari libur, keahlian, dan persen komisi tiap terapis. Yang cuti tidak muncul di pilihan reservasi."
+				},
+				{
+					"name": "Member",
+					"text": "Paket prabayar dengan sisa sesi, masa berlaku, dan riwayat treatment. Tamu bertanya sisa sesinya, jawabannya satu ketukan."
+				}
+			]
+		},
+		"tarif": {
+			"kicker": "Halaman belakang",
+			"title": "Daftar tarif langganan",
+			"intro": "Dibayar per bulan, tanpa biaya per transaksi. Semua modul ada di tiap paket; yang berbeda hanya jumlah terapis, ruangan, dan cabang.",
+			"cols": [
+				"Paket",
+				"Cocok untuk",
+				"Terapis",
+				"Ruangan",
+				"Cabang",
+				"Per bulan"
+			],
+			"rows": [
+				{
+					"name": "Kursi Satu",
+					"fit": "Salon rumahan dengan satu atau dua kursi",
+					"therapists": "3",
+					"rooms": "2",
+					"branches": "1",
+					"price": "Rp 149.000"
+				},
+				{
+					"name": "Salon Madya",
+					"fit": "Salon dengan ruang facial dan meja kuku",
+					"therapists": "12",
+					"rooms": "8",
+					"branches": "1",
+					"price": "Rp 349.000"
+				},
+				{
+					"name": "Rantai Cabang",
+					"fit": "Beberapa cabang dengan member bersama",
+					"therapists": "40",
+					"rooms": "30",
+					"branches": "3",
+					"price": "Rp 749.000"
+				}
+			],
+			"note": "Harga contoh untuk keperluan demo template. Pembeli template bebas menentukan harga produknya sendiri."
+		},
+		"faq": {
+			"kicker": "Kolom redaksi",
+			"title": "Tanya jawab",
+			"items": [
+				{
+					"q": "Apakah data di demo ini asli?",
+					"a": "Bukan. Semua nama tamu, terapis, dan angka adalah data contoh yang dibuat untuk demo. Tidak ada yang dikirim ke server."
+				},
+				{
+					"q": "Apakah resepsionis bisa memakainya dari HP?",
+					"a": "Bisa. Papan jadwal dan tabel menggeser ke samping di dalam wadahnya, dan form tambah reservasi muat di layar HP."
+				},
+				{
+					"q": "Bagaimana kalau tamu mengganti jam?",
+					"a": "Ubah reservasinya. Teduh memeriksa lagi apakah terapis dan ruangan masih kosong, lalu pengingatnya ikut berubah."
+				},
+				{
+					"q": "Sisa sesi member bisa dipakai di cabang lain?",
+					"a": "Bisa. Sisa sesi melekat pada member, bukan pada cabang, jadi paket Rantai Cabang berbagi satu saldo."
+				},
+				{
+					"q": "Bagaimana komisi terapis dihitung?",
+					"a": "Persen komisi diisi per terapis. Komisi dihitung dari treatment yang berstatus selesai, bukan dari yang baru dijadwalkan."
+				},
+				{
+					"q": "Apakah ada versi bahasa Inggris?",
+					"a": "Ada. Tombol ID atau EN di pojok atas mengganti seluruh tulisan, termasuk di dasbor."
+				}
+			]
+		},
+		"colophon": {
+			"title": "Kolofon",
+			"about": "Teduh adalah aplikasi manajemen salon kecantikan: reservasi, kasir, stok, dan member. Halaman ini edisi demo; seluruh nama dan angka di dalamnya fiktif.",
+			"address": "Redaksi",
+			"addressText": "Jl. Kawi No. 18, Malang 65119",
+			"phone": "Telepon 0812-0000-1234",
+			"email": "halo@teduh.contoh.id",
+			"access": "Akses",
+			"register": "Daftar",
+			"credit": "Template oleh SumberDev",
+			"printed": "Dicetak di layar, edisi demo."
+		}
+	},
+	"res": {
+		"folio": "No. 02, jadwal",
+		"title": "Reservasi",
+		"subtitle": "Jadwal treatment per terapis dan ruangan. Jam yang bentrok ditolak saat disimpan.",
+		"add": "Tambah reservasi",
+		"edit": "Ubah reservasi",
+		"formHint": "Terapis dan ruangan diperiksa agar tidak bentrok.",
+		"boardTitle": "Papan jadwal",
+		"prevDay": "Hari sebelumnya",
+		"nextDay": "Hari berikutnya",
+		"today": "Hari ini",
+		"listTitle": "Daftar reservasi",
+		"search": "Cari nama, nomor, terapis, layanan…",
+		"allStatus": "Semua status",
+		"filterStatus": "Saring berdasarkan status",
+		"col": {
+			"id": "Nomor",
+			"when": "Jam",
+			"customer": "Tamu",
+			"service": "Layanan",
+			"therapist": "Terapis",
+			"room": "Ruangan",
+			"status": "Status",
+			"reminder": "Pengingat H-1"
+		},
+		"reminderSent": "Terkirim",
+		"reminderNone": "Belum",
+		"reminderH1": "Kirim pengingat H-1 ke tamu",
+		"date": "Tanggal",
+		"time": "Jam mulai",
+		"errHours": "Di luar jam buka (09.00 sampai 20.00).",
+		"errTherapist": "Terapis ini sudah punya jadwal di jam tersebut.",
+		"errRoom": "{room} sudah dipakai di jam tersebut.",
+		"status": {
+			"scheduled": "Dijadwalkan",
+			"confirmed": "Dikonfirmasi",
+			"ongoing": "Berlangsung",
+			"done": "Selesai",
+			"cancelled": "Batal",
+			"noshow": "Tidak hadir"
+		}
+	},
+	"svc": {
+		"folio": "No. 03, menu treatment",
+		"title": "Layanan dan paket",
+		"subtitle": "Daftar treatment dengan durasi dan harga. Ubah sekali, jadwal dan kasir mengikuti.",
+		"add": "Tambah layanan",
+		"edit": "Ubah layanan",
+		"search": "Cari layanan atau isi paket…",
+		"allCategories": "Semua",
+		"filterCategory": "Saring berdasarkan kategori",
+		"cat": {
+			"rambut": "Rambut",
+			"wajah": "Wajah",
+			"kuku": "Kuku",
+			"tubuh": "Tubuh",
+			"pengantin": "Paket pengantin"
+		},
+		"col": {
+			"name": "Layanan",
+			"category": "Kategori",
+			"duration": "Durasi",
+			"price": "Harga",
+			"status": "Status"
+		},
+		"priceHint": "Dalam Rupiah, tanpa titik.",
+		"contents": "Isi paket",
+		"contentsHint": "Tulis treatment yang termasuk, dipisah koma.",
+		"activeLabel": "Tampil di pilihan reservasi dan kasir"
+	},
+	"trp": {
+		"folio": "No. 04, tim",
+		"title": "Terapis",
+		"subtitle": "Keahlian, shift, hari kerja, dan persen komisi tiap terapis.",
+		"add": "Tambah terapis",
+		"edit": "Ubah terapis",
+		"search": "Cari nama atau nomor telepon…",
+		"allBranches": "Semua cabang",
+		"filterBranch": "Saring berdasarkan cabang",
+		"branch": "Cabang",
+		"col": {
+			"name": "Terapis",
+			"skills": "Keahlian",
+			"shift": "Shift",
+			"days": "Hari kerja",
+			"commission": "Komisi",
+			"status": "Status"
+		},
+		"daysAria": "Hari kerja dalam sepekan, Senin sampai Minggu",
+		"shift": {
+			"pagi": "Shift pagi",
+			"siang": "Shift siang",
+			"penuh": "Shift penuh"
+		},
+		"status": {
+			"active": "Bertugas",
+			"leave": "Cuti",
+			"sick": "Izin sakit"
+		},
+		"errCommission": "Isi persen komisi antara 0 dan 60.",
+		"errSkills": "Pilih minimal satu keahlian."
+	},
+	"prd": {
+		"folio": "No. 05, gudang",
+		"title": "Stok produk",
+		"subtitle": "Produk pakai di ruang treatment dan produk jual di etalase, lengkap dengan tanggal kedaluwarsa.",
+		"add": "Tambah produk",
+		"edit": "Ubah produk",
+		"search": "Cari nama atau kode produk…",
+		"alertLine": "{n} produk perlu perhatian per {date}: stok menipis atau kedaluwarsa dalam 60 hari.",
+		"allTypes": "Semua",
+		"filterType": "Saring berdasarkan jenis produk",
+		"filterWatch": "Saring berdasarkan kondisi",
+		"watch": {
+			"all": "Semua kondisi",
+			"soon": "Segera kedaluwarsa",
+			"expired": "Sudah kedaluwarsa",
+			"low": "Stok menipis"
+		},
+		"type": {
+			"pakai": "Produk pakai",
+			"jual": "Produk jual"
+		},
+		"col": {
+			"name": "Produk",
+			"type": "Jenis",
+			"stock": "Stok",
+			"expiry": "Kedaluwarsa",
+			"price": "Harga"
+		},
+		"category": "Kategori",
+		"minStock": "Batas minimum",
+		"unit": "Satuan",
+		"lowStock": "Di bawah batas {min}",
+		"expiredAgo": "Lewat {n} hari",
+		"soonIn": "{n} hari lagi",
+		"okState": "Aman"
+	},
+	"mbr": {
+		"folio": "No. 06, langganan",
+		"title": "Member",
+		"subtitle": "Paket prabayar, sisa sesi, masa berlaku, dan riwayat treatment tiap member.",
+		"add": "Tambah member",
+		"edit": "Ubah member",
+		"search": "Cari nama, telepon, atau paket…",
+		"filterWatch": "Saring berdasarkan kondisi paket",
+		"watch": {
+			"all": "Semua paket",
+			"low": "Sisa 1 atau 2 sesi",
+			"expired": "Masa berlaku lewat",
+			"empty": "Sesi habis"
+		},
+		"col": {
+			"name": "Member",
+			"level": "Tingkat",
+			"package": "Paket",
+			"left": "Sisa sesi",
+			"valid": "Berlaku sampai"
+		},
+		"level": {
+			"melati": "Melati",
+			"kenanga": "Kenanga",
+			"anggrek": "Anggrek"
+		},
+		"leftOf": "Sisa {left} dari {total}",
+		"expired": "Lewat masa berlaku",
+		"used": "Sesi terpakai",
+		"errUsed": "Isi 0 sampai {max}.",
+		"history": "Riwayat treatment",
+		"historyTitle": "Riwayat {name}",
+		"historyEmpty": "Belum ada treatment yang tercatat."
+	},
+	"sidebar": {
+		"branch": "Cabang",
+		"search": "Cari menu",
+		"shortcut": "Ctrl K",
+		"searchHint": "Cari menu",
+		"b1": "Kenanga Asri, Malang",
+		"b2": "Kenanga Dieng",
+		"b3": "Kenanga Batu",
+		"empty": "Tidak ada menu yang cocok.",
+		"logout": "Keluar",
+		"today": "Hari ini",
+		"shift": "Shift siang",
+		"quick": "Reservasi baru"
+	}
+}
